@@ -94,7 +94,74 @@
 | **`4`** | 매우나쁨 (Critical) | 광역버스 (빨강) | `#E60012` | `#FDF2F3` | 히어로 카드 · 경고 수치 · 지도 필터 |
 | **CTA / Brand** | 기본 액션 · 스플래시 | 심야버스 N (딥 네이비) | `#0B1635` | `#FFFFFF` | 스플래시 배경 · 주요 버튼 · 선택 카드 |
 
-### 3.2 화면 아키텍처 및 사용자 흐름
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/theme_1_good.png" width="190" alt="좋음 테마 (파랑)" /></td>
+    <td align="center"><img src="docs/screenshots/theme_2_moderate.png" width="190" alt="보통 테마 (초록)" /></td>
+    <td align="center"><img src="docs/screenshots/theme_3_bad.png" width="190" alt="나쁨 테마 (노랑)" /></td>
+    <td align="center"><img src="docs/screenshots/theme_4_critical.png" width="190" alt="매우나쁨 테마 (빨강)" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>1단계 · 좋음</b><br/><sub>간선버스 블루 (#0068B7)</sub></td>
+    <td align="center"><b>2단계 · 보통</b><br/><sub>지선버스 그린 (#53B332)</sub></td>
+    <td align="center"><b>3단계 · 나쁨</b><br/><sub>순환버스 옐로우 (#F2B700)</sub></td>
+    <td align="center"><b>4단계 · 매우나쁨</b><br/><sub>광역버스 레드 (#E60012)</sub></td>
+  </tr>
+</table>
+
+### 3.2 주요 화면 스크린샷
+
+#### 스플래시 · 계정 및 알림/GPS 설정
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/01_splash.png" width="230" alt="스플래시 로딩 화면" /></td>
+    <td align="center"><img src="docs/screenshots/08_account_settings.png" width="230" alt="계정 및 설정 다이얼로그" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>스플래시 로딩 화면</b><br/><sub>딥 네이비 배경 · 4색 컬러 바 · 초기 데이터 선행 동기화</sub></td>
+    <td align="center"><b>계정 및 알림 · GPS 설정</b><br/><sub>이메일 로그인/로그아웃 · 악화 경고 알림 · GPS 자동 갱신</sub></td>
+  </tr>
+</table>
+
+#### TAB 1 · 실시간 대기질 대시보드 & 관측소별 보로노이 지도
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/02_dashboard.png" width="280" alt="실시간 대기질 대시보드 상단" /></td>
+    <td align="center"><img src="docs/screenshots/03_dashboard_map.png" width="280" alt="관측소별 보로노이 대기질 지도" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>대기질 대시보드 (CAI · 2×2 지표)</b><br/><sub>닉네임 표시 · 통합대기지수 히어로 카드 · PM10/PM2.5/O3</sub></td>
+    <td align="center"><b>관측소별 보로노이 색상 필터 지도</b><br/><sub>OpenStreetMap 기반 관할 구역 분할 · 등급별 반투명 필터</sub></td>
+  </tr>
+</table>
+
+#### TAB 2 → TAB 3-B · AI 맞춤형 야외 활동 코칭 & 활동 기록
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/04_diagnosis_input.png" width="230" alt="AI 야외 활동 진단 입력" /></td>
+    <td align="center"><img src="docs/screenshots/05_diagnosis_report.png" width="230" alt="AI 판정 리포트" /></td>
+    <td align="center"><img src="docs/screenshots/07_activity_logs.png" width="230" alt="내 활동 기록 및 체감 별점" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI 진단 조건 입력 (TAB 2-A)</b><br/><sub>활동 4종 선택 · 호흡기 민감군 · 고강도(60분)</sub></td>
+    <td align="center"><b>AI 판정 리포트 (TAB 2-B)</b><br/><sub>추천/주의/비추천 배너 · Gemini 맞춤 행동 가이드</sub></td>
+    <td align="center"><b>내 활동 기록 & 별점 (TAB 3-B)</b><br/><sub>체감 만족도(0.5점) 저장 · 누적 이력 조회/수정</sub></td>
+  </tr>
+</table>
+
+#### TAB 3-A · 즐겨찾기 지역 비교 & 한글 측정소 검색
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/06_favorites.png" width="230" alt="즐겨찾기 지역 목록" /></td>
+    <td align="center"><img src="docs/screenshots/09_favorite_search.png" width="230" alt="즐겨찾기 측정소 초성 검색" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>즐겨찾기 지역 목록 (TAB 3-A)</b><br/><sub>멀티 측정소 등급 비교 · 원클릭 전환 · 길게 눌러 삭제</sub></td>
+    <td align="center"><b>한글 측정소 추천 검색</b><br/><sub>분리 자모 조합 · 에어코리아 카탈로그 초성/지역 검색</sub></td>
+  </tr>
+</table>
+
+### 3.3 화면 아키텍처 및 사용자 흐름
 
 ```mermaid
 flowchart LR
