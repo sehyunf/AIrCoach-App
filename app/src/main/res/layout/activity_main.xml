@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/grade_good_bg"
+        android:orientation="vertical">
+
+    <!-- Main Screen Content Area (5 screens across 3 tabs) -->
+    <FrameLayout
+        android:id="@+id/containerContent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- Tab 1: Screen 1 - Real-time Air Quality Dashboard -->
+        <include
+            android:id="@+id/viewDashboard"
+            layout="@layout/view_tab_dashboard"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible" />
+
+        <!-- Tab 2-A: Screen 2-A - AI Activity Diagnosis Input -->
+        <include
+            android:id="@+id/viewDiagnosisInput"
+            layout="@layout/view_tab_diagnosis_input"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <!-- Tab 2-B: Screen 2-B - AI Activity Diagnosis Report -->
+        <include
+            android:id="@+id/viewDiagnosisReport"
+            layout="@layout/view_tab_diagnosis_report"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <!-- Tab 3-A: Screen 3-A - Favorite Locations -->
+        <include
+            android:id="@+id/viewFavorites"
+            layout="@layout/view_tab_favorites"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <!-- Tab 3-B: Screen 3-B - Activity Feedback & Alert Settings -->
+        <include
+            android:id="@+id/viewFeedbackSettings"
+            layout="@layout/view_tab_feedback_settings"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+    <!-- Bottom 3-Tab Floating Navigation Bar -->
+    <LinearLayout
+        android:id="@+id/bottomTabBar"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_bottom_nav"
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tabAirQuality"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="@string/tab_air_quality"
+            android:textColor="@color/grade_good"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tabAiDiagnosis"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="@string/tab_ai_diagnosis"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:textStyle="normal" />
+
+        <TextView
+            android:id="@+id/tabRecords"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="@string/tab_records"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:textStyle="normal" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Full-Screen Splash / Loading Overlay (Proposal Slide 1 Design) -->
+    <include
+        android:id="@+id/viewSplashOverlay"
+        layout="@layout/view_splash_screen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="visible" />
+
+</FrameLayout>

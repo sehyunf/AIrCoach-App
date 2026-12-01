@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">AIrCoach</string>
+
+    <!-- Splash / Loading Screen -->
+    <string name="splash_brand_kr">에어코치</string>
+    <string name="splash_subtitle">실시간 대기질 · AI 맞춤형 야외 활동 코칭</string>
+    <string name="splash_loading_text">대기질 정보 불러오는 중...</string>
+
+    <!-- Bottom Tabs -->
+    <string name="tab_air_quality">대기질</string>
+    <string name="tab_ai_diagnosis">AI 진단</string>
+    <string name="tab_records">기록</string>
+
+    <!-- Screen 1: Dashboard -->
+    <string name="label_cai_title">통합대기지수 CAI</string>
+    <string name="label_pm10">PM10</string>
+    <string name="label_pm25">PM2.5</string>
+    <string name="label_o3">오존 O3</string>
+    <string name="label_temp_humidity">기온·습도</string>
+    <string name="cd_refresh">대기질 새로고침</string>
+    <string name="cd_user_profile">로그인 및 설정</string>
+    <string name="label_login">로그인</string>
+    <string name="label_station_map_title">관측소별 대기질 지도</string>
+    <string name="btn_map_my_location">내 위치</string>
+    <string name="grade_good_short">좋음</string>
+    <string name="grade_moderate_short">보통</string>
+    <string name="grade_bad_short">나쁨</string>
+    <string name="grade_critical_short">매우나쁨</string>
+
+    <!-- User Account & Settings Dialog -->
+    <string name="dialog_account_title">계정 및 설정</string>
+    <string name="label_email_login_title">이메일 로그인</string>
+    <string name="msg_email_login_guide">가입된 이메일로 바로 로그인하거나, 신규 이메일은 닉네임 입력 후 가입할 수 있습니다.</string>
+    <string name="hint_login_email">이메일 입력 (예: runner@aircoach.kr)</string>
+    <string name="btn_login">로그인</string>
+    <string name="btn_logging_in">확인 중...</string>
+    <string name="btn_logout">로그아웃</string>
+    <string name="msg_invalid_email">올바른 이메일 형식을 입력해 주세요.</string>
+    <string name="dialog_signup_nickname_title">신규 회원가입</string>
+    <string name="msg_signup_nickname_guide">아직 등록되지 않은 이메일입니다.\n에어코치에서 사용할 닉네임을 입력해 주세요.</string>
+    <string name="hint_signup_nickname">닉네임 입력</string>
+    <string name="btn_signup_submit">가입하고 로그인</string>
+    <string name="msg_invalid_nickname">닉네임을 1~50자 이내로 입력해 주세요.</string>
+    <string name="label_empty_favorites">등록된 즐겨찾기 지역이 없습니다.\n우측 상단 + 버튼으로 자주 보는 측정소를 추가해 보세요.</string>
+    <string name="label_empty_favorites_guest">로그인 후 자주 보는 지역을 즐겨찾기로 관리할 수 있습니다.</string>
+    <string name="label_favorites_delete_hint">지역 카드를 누르면 선택, 길게 누르면 삭제할 수 있어요.</string>
+
+    <!-- Screen 2-A: AI Diagnosis Input -->
+    <string name="title_ai_diagnosis">AI 활동 진단</string>
+    <string name="label_select_activity">활동 유형 선택</string>
+    <string name="activity_running">러닝</string>
+    <string name="activity_walking">산책</string>
+    <string name="activity_cycling">자전거</string>
+    <string name="activity_hiking">등산</string>
+    <string name="label_sensitive_group">호흡기 민감군</string>
+    <string name="label_high_intensity">고강도 (60분)</string>
+    <string name="btn_run_diagnosis">AI 진단 실행</string>
+
+    <!-- Screen 2-B: AI Diagnosis Report -->
+    <string name="title_ai_report">AI 진단 리포트</string>
+    <string name="label_ai_verdict">AI 판정 결과</string>
+    <string name="label_action_guide">맞춤 행동 가이드</string>
+    <string name="btn_save_log_and_rate">진단 이력 및 만족도 기록</string>
+    <string name="cd_back">뒤로가기</string>
+
+    <!-- Screen 3-A: Favorites -->
+    <string name="title_favorites">즐겨찾기 지역</string>
+    <string name="tab_sub_favorites">즐겨찾기 지역</string>
+    <string name="tab_sub_feedback">내 기록</string>
+    <string name="label_currently_selected">현재 선택됨</string>
+    <string name="cd_add_favorite">즐겨찾기 지역 추가</string>
+    <string name="dialog_add_favorite_title">즐겨찾기 지역 추가</string>
+    <string name="hint_place_name">별칭 (예: 집, 회사, 한강공원)</string>
+    <string name="hint_station_name">측정소 검색 (예: 종로구, 강남구)</string>
+    <string name="msg_station_search_guide">한글로 측정소를 검색한 뒤 아래 추천 목록에서 선택해 주세요.</string>
+    <string name="msg_station_korean_only">한글 측정소명만 입력 가능합니다. 다른 언어나 기호는 등록할 수 없습니다.</string>
+    <string name="msg_station_not_found">해당 지역에 등록된 측정소가 없습니다. 추천 측정소에서 선택해 주세요.</string>
+    <string name="msg_station_select_from_list">아래 추천 측정소 중 하나를 선택해 주세요.</string>
+
+    <!-- Screen 3-B: My Records & Settings -->
+    <string name="title_feedback_settings">내 기록</string>
+    <string name="label_today_feeling">오늘의 활동 체감도</string>
+    <string name="label_pending_feedback_title">방금 진행한 AI 활동 진단 기록</string>
+    <string name="btn_save_feedback">체감 기록 저장</string>
+    <string name="label_previous_records">이전 활동 기록</string>
+    <string name="label_empty_records">아직 저장된 활동 기록이 없습니다.\nAI 활동 진단 후 체감 기록을 남겨보세요.</string>
+    <string name="btn_edit_rating">별점 수정</string>
+    <string name="dialog_edit_rating_title">활동 기록 상세 및 별점 수정</string>
+    <string name="label_alert_settings_section">알림 및 위치 설정</string>
+    <string name="label_alert_worse">악화 경고 알림</string>
+    <string name="label_gps_auto">GPS 자동 갱신</string>
+
+    <!-- Toggle States -->
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+</resources>

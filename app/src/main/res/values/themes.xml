@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.AIrCoachApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/grade_good</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/splash_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.AIrCoachApp" parent="Base.Theme.AIrCoachApp" />
+
+    <!-- Custom RatingBar style with gold stars -->
+    <style name="AirCoachRatingBar" parent="Widget.AppCompat.RatingBar">
+        <item name="colorControlNormal">@color/star_empty</item>
+        <item name="colorControlActivated">@color/star_gold</item>
+    </style>
+</resources>
